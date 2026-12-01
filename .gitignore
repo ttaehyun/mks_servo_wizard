@@ -1,0 +1,22 @@
+# Python virtual environments (절대 업로드 불필요 — OS별로 requirements.txt로 재설치됨)
+.venv/
+.venv_ubuntu/
+venv/
+env/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller build artifacts & binaries
+build/
+dist/
+*.spec
+
+# Local packaging zip (Git clone 사용 시 불필요)
+MKS_Servo_Wizard_Ubuntu_Kit.zip
+
+# Logs
+*.log
+mks_can_log*.txt

@@ -1,0 +1,74 @@
+{
+  "dark_mode": true,
+  "gear_ratios": {
+    "2": 30.0
+  },
+  "aliases": {
+    "2": "J2"
+  },
+  "custom_macros": [
+    {
+      "name": "🔁 360° 연속 회전",
+      "repeat": 0,
+      "use_panel_speed": true,
+      "steps": [
+        {
+          "action": "rel",
+          "deg": 360.0,
+          "rpm": 300,
+          "acc": 10,
+          "dwell": 0.05
+        }
+      ]
+    },
+    {
+      "name": "↔ +180° ↔ -180° 자동 왕복",
+      "repeat": 0,
+      "use_panel_speed": true,
+      "steps": [
+        {
+          "action": "abs",
+          "deg": 180.0,
+          "rpm": 300,
+          "acc": 10,
+          "dwell": 0.35
+        },
+        {
+          "action": "abs",
+          "deg": -180.0,
+          "rpm": 300,
+          "acc": 10,
+          "dwell": 0.35
+        }
+      ]
+    },
+    {
+      "name": "🎯 ±90° → 0° 복귀 (5회)",
+      "repeat": 5,
+      "use_panel_speed": false,
+      "steps": [
+        {
+          "action": "abs",
+          "deg": 90.0,
+          "rpm": 300,
+          "acc": 10,
+          "dwell": 0.4
+        },
+        {
+          "action": "abs",
+          "deg": -90.0,
+          "rpm": 300,
+          "acc": 10,
+          "dwell": 0.4
+        },
+        {
+          "action": "abs",
+          "deg": 0.0,
+          "rpm": 200,
+          "acc": 10,
+          "dwell": 0.6
+        }
+      ]
+    }
+  ]
+}
